@@ -15,7 +15,7 @@ export default function Closing() {
       <div className="max-w-3xl mx-auto px-6 text-center">
         <h2 className="font-black text-4xl text-gray-900 mb-6">감사합니다</h2>
         <p className="text-gray-600 leading-relaxed mb-10 break-keep">
-          끝까지 읽어주셔서 감사합니다. 확인되지 않는 것은 끝까지 확인하는 태도로, 온라인 채널 물류 업무에 보탬이 되겠습니다.
+          끝까지 읽어주셔서 감사합니다. 확인되지 않는 것은 끝까지 확인하는 태도로, 시스템운영 업무에 보탬이 되겠습니다.
         </p>
         <div className="grid sm:grid-cols-2 gap-4">
           {LINKS.map((l) => (

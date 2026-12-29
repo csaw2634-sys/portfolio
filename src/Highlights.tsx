@@ -1,9 +1,9 @@
 import SectionTitle from "./SectionTitle";
 
 const CASES = [
-  { title: "신발 멀티샵", action: "물류박스와 매대를 확인하고 담당 점장님께 확인 요청", job: "누락 상품 추적", href: "#field" },
-  { title: "들고모여", action: "분류 규칙을 고치고 식당 6,040곳 재분류", job: "상품 정보 점검", href: "#projects" },
-  { title: "KFC", action: "조리 사이 빈 시간에 밀린 공정 지원", job: "물량 급증 대응", href: "#field" },
+  { title: "ABC마트", action: "물류박스와 매대를 확인하고 담당 점장님께 확인 요청", job: "누락 상품 추적", href: "#field" },
+  { title: "들고모여", action: "분류 규칙을 고치고 식당 6,040곳 재분류", job: "데이터 오류 해결", href: "#projects" },
+  { title: "KFC", action: "조리 사이 빈 시간에 밀린 공정 지원", job: "현장 병목 대응", href: "#field" },
 ];
 
 export default function Highlights() {

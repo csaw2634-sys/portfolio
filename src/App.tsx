@@ -17,12 +17,12 @@ const NAV_ITEMS = [
 const STATS = [
   { value: "320족", label: "특판 출고 중 누락된 한 족을 찾아 회수" },
   { value: "6,040곳", label: "음식 분류를 바로잡은 식당 데이터" },
-  { value: "94.0%", label: "후기 분석 정확도 (공개 후기 4,000건 기준)" },
+  { value: "12개", label: "백업과 예행연습을 거쳐 이관을 검증한 DB 테이블" },
 ];
 
 const PROFILE = [
-  { title: "프로필", rows: [["이름", "김경민"], ["지원 직무", "온라인 채널 물류 담당"], ["연락처", "010-5820-0628"], ["이메일", "wkaksk1@naver.com"]] },
-  { title: "경력", rows: [["2024.04 – 2026.06", "신발 멀티샵"], ["2022.07 – 2023.10", "KFC"]] },
+  { title: "프로필", rows: [["이름", "김경민"], ["지원 직무", "시스템운영"], ["연락처", "010-5820-0628"], ["이메일", "wkaksk1@naver.com"]] },
+  { title: "경력", rows: [["2024.04 – 2026.06", "ABC마트"], ["2022.07 – 2023.10", "KFC"]] },
   { title: "교육", rows: [["2026.09.10 – 2027.03.12", "데이터와 AI 융합 미디어 혁신 과정 (수강 중)"]] },
   { title: "학력", rows: [["2015.03 – 2022.02", "동신대학교 유아교육학과 졸업"], ["2015.02", "고등학교 졸업"]] },
 ];
@@ -92,9 +92,9 @@ function Hero() {
         <div>
           <p className="font-mono text-blue-600 text-xs tracking-[0.3em] uppercase mb-6 fade-up fade-up-1">Portfolio · 2026</p>
           <h1 className="font-black text-6xl md:text-7xl leading-[1.05] text-gray-900 mb-3 fade-up fade-up-2">김경민</h1>
-          <p className="font-extrabold text-2xl md:text-3xl text-blue-600 mb-6 fade-up fade-up-2">온라인 채널 물류 담당 지원자</p>
+          <p className="font-extrabold text-2xl md:text-3xl text-blue-600 mb-6 fade-up fade-up-2">시스템운영 지원자</p>
           <p className="text-gray-600 text-lg leading-relaxed mb-8 fade-up fade-up-3 max-w-lg break-keep">
-            매장에서는 <strong className="text-gray-900">사라진 신발 한 족</strong>을 끝까지 찾았고,
+            ABC마트 매장에서는 <strong className="text-gray-900">사라진 신발 한 족</strong>을 끝까지 찾았고,
             프로젝트에서는 <strong className="text-gray-900">식당 6,040곳의 분류 오류</strong>를 바로잡았습니다.
             확인되지 않은 것을 그냥 넘기지 않습니다.
           </p>
