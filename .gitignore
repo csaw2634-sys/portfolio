@@ -1,0 +1,12 @@
+node_modules/
+# npm run build:site 결과물. 배포할 때는 GitHub Actions가 새로 만듭니다.
+website/
+dist/
+.env
+.env.*
+.claude/
+*.log
+.DS_Store
+Thumbs.db
+# 화면에 쓰지 않는 예전 템플릿 이미지
+src/imports/*.jpeg
