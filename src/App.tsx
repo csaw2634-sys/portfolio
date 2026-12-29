@@ -27,6 +27,9 @@ const PROFILE = [
   { title: "학력", rows: [["2015.03 – 2022.02", "동신대학교 유아교육학과 졸업"], ["2015.02", "고등학교 졸업"]] },
 ];
 
+/* public/resume.pdf. 이력서를 고치면 이 파일을 바꿉니다. */
+const RESUME_URL = `${import.meta.env.BASE_URL}resume.pdf`;
+
 /* ─── navbar ────────────────────────────────────────────────────── */
 
 function Navbar() {
@@ -105,6 +108,9 @@ function Hero() {
             <a href="#field" className="px-6 py-3 rounded border border-blue-600 text-blue-600 hover:bg-blue-50 font-semibold text-sm transition-colors duration-200">
               현장 경험 보기
             </a>
+            <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded border border-blue-600 text-blue-600 hover:bg-blue-50 font-semibold text-sm transition-colors duration-200">
+              이력서 보기
+            </a>
           </div>
         </div>
         <ul className="flex flex-col gap-3 md:gap-4 fade-up fade-up-3">
@@ -142,6 +148,9 @@ function Profile() {
             </div>
           ))}
         </div>
+        <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" className="inline-flex mt-8 px-6 py-3 rounded bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm transition-colors duration-200">
+          이력서 PDF 보기
+        </a>
       </div>
     </section>
   );
