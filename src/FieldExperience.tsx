@@ -2,7 +2,7 @@ import SectionTitle from "./SectionTitle";
 
 const CASES = [
   {
-    place: "신발 멀티샵", period: "2024.04 – 2026.06",
+    place: "ABC마트", period: "2024.04 – 2026.06",
     title: "특판 320족 중 사라진 한 족을 찾다",
     rows: [
       ["상황", "인근 매장의 특판 행사에 신발 320족을 정리해 보내는 과정에서 한 족이 확인되지 않았습니다."],
